@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate | <a href='https://math.unm.edu/'>Department of Mathematics and Statistics</a> | <a href='https://unm.edu/'>University of New Mexico</a> | <a href='https://www.linkedin.com/in/jose-jairo-garcia/'>LinkedIn Profile</a>
+subtitle: PhD Candidate in Mathematics | Operator Theory and Computational Methods | <a href='https://unm.edu/'>University of New Mexico</a>
 
 profile:
   align: right
@@ -18,16 +18,12 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Welcome! I am a PhD candidate in the Department of Mathematics and Statistics at the University of New Mexico. My research lies at the intersection of linear algebra, quantum mechanics, condensed matter physics, and network science, where I develop mathematical and computational methods for understanding complex systems. I am particularly interested in how mathematical structure can reveal hidden patterns in physical and data-driven systems.
+Welcome! I am a PhD candidate in the Department of Mathematics and Statistics at the University of New Mexico. My research lies at the intersection of operator theory, numerical linear algebra, scientific computing, and mathematical physics. I develop rigorous and computational methods for studying topological quantum systems, non-Hermitian spectral theory, and localized states in large physical systems.
 
-A significant portion of my research focuses on composite operator approaches to quantum systems and the computation of topological invariants for physical systems. This work has applications to topological materials and non-Hermitian physics, where many theoretical challenges remain open. I am also interested in approximate joint eigenvectors of nearly commuting matrices, graph sparsification, and computational approaches to large-scale scientific problems.
+My work has two complementary directions. In one, I translate operator-theoretic topological invariants into certified matrix computations for quantum materials. In the other, I develop composite-operator and pseudospectral methods for detecting approximate joint eigenstates and quantifying spectral stability. I am also interested in related computational questions, including graph sparsification and the design of scalable algorithms for scientific applications.
 
-Alongside my research, I am passionate about teaching and mentoring students. Over the past six years, I have taught undergraduate courses including Calculus, Linear Algebra, and Ordinary Differential Equations. One of my favorite parts of teaching is helping students realize that mathematics is more than a collection of formulas and procedures; it is a language for describing patterns, solving problems, and communicating ideas. I strive to create learning environments where students feel comfortable asking questions, making mistakes, and developing confidence in their ability to think mathematically.
+Alongside my research, I am committed to inclusive and active teaching. I have served as Instructor of Record for Calculus I, Calculus II, Linear Algebra, and Ordinary Differential Equations. My courses emphasize conceptual understanding, clear mathematical communication, and productive engagement with mistakes. I work to make mathematics accessible to students with varied backgrounds and responsibilities and welcome opportunities to mentor undergraduate and graduate researchers.
 
-I am also interested in mentoring undergraduate research and reading courses. Whether a student is encountering advanced mathematics for the first time or considering graduate school, I enjoy helping them develop the skills and confidence needed to tackle challenging problems independently. Some of the most rewarding moments in teaching occur when students begin to see connections between mathematics, computation, and the world around them.
-
-I have also had the opportunity to collaborate with researchers at Sandia National Laboratories on projects involving quantum systems, topological materials, and scientific computing.
-
-Beyond research and teaching, I am actively involved in the mathematical community. I currently serve as Treasurer of the University of New Mexico Association for Women in Mathematics Student Chapter and as an officer of both the UNM SIAM Student Chapter and the Mathematics and Statistics Graduate Student Organization. Through these organizations, I enjoy supporting outreach, professional development, student engagement, and building a welcoming mathematical community.
+I have also collaborated with researchers at Sandia National Laboratories on problems involving topological materials, non-Hermitian physics, and scientific computing. I currently serve as Treasurer of the University of New Mexico Association for Women in Mathematics Student Chapter and as an officer of both the UNM SIAM Student Chapter and the Mathematics and Statistics Graduate Student Organization.
 
 When I am not doing mathematics, I enjoy spending time with family, camping, traveling, corresponding with pen pals, watching anime, and especially reading manga.
