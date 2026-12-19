@@ -4,8 +4,8 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: José
-middle_name: J.
-last_name: Garcia
+middle_name: Jairo
+last_name: García
 email: josejgarcia@unm.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   José J. Garcia's Personal Website.
