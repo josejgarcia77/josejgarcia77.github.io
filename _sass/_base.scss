@@ -766,10 +766,14 @@ footer.sticky-bottom {
           font-style: normal;
         }
 
-        > span.more-authors {
+        > button.more-authors {
+          background: none;
+          border: 0;
           color: var(--global-text-color);
           border-bottom: 1px dashed var(--global-text-color);
           cursor: pointer;
+          font: inherit;
+          padding: 0;
 
           &:hover {
             color: var(--global-text-color);

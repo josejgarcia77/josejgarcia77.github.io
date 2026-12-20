@@ -1,4 +1,12 @@
 $(document).ready(function () {
+  $("button.more-authors").click(function () {
+    const button = $(this);
+    const expanded = button.attr("aria-expanded") === "true";
+    button.prev(".additional-authors").children("span").prop("hidden", expanded);
+    button.attr("aria-expanded", String(!expanded));
+    button.text(expanded ? button.attr("data-collapsed-label") : "Hide additional authors");
+  });
+
   // add toggle functionality to abstract, award and bibtex buttons
   $("a.abstract").click(function () {
     $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
