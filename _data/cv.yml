@@ -1,97 +1,469 @@
-- title: General Information
-  type: map
+- title: Contact
+  type: list
   contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+    - 'Phone: <a href="tel:+16163291384">616.329.1384</a>'
+    - 'Email: <a href="mailto:josejgarcia@unm.edu">josejgarcia@unm.edu</a>'
+    - 'Website: <a href="https://josejgarcia77.github.io/">josejgarcia77.github.io</a>'
+
+- title: Professional Summary
+  contents: >-
+    Ph.D. candidate in Mathematics at the University of New Mexico. Research at the intersection of linear algebra and mathematical physics,
+    with emphasis on composite-operator methods for quantum systems, topological invariants, and non-Hermitian physics.
+    Experienced instructor (Calculus, Linear Algebra, ODE) with a strong commitment to inclusive teaching, mentoring, and departmental service.
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Doctor of Philosophy in Mathematics
+      institution: University of New Mexico, Albuquerque, NM
+      year: Expected May 2027
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "Member: Pi Mu Epsilon; American Mathematical Society (Graduate Student Member); Society for Industrial and Applied Mathematics (Graduate Student Member)."
+    - title: Master of Science in Mathematics
+      institution: University of New Mexico, Albuquerque, NM
+      year: Graduated July 2026
+    - title: Bachelor of Science in Mathematics
+      institution: Grand Valley State University, Allendale, MI
+      year: Graduated May 2020
       description:
-        - Description 1.
-        - Description 2.
+        - "Member: Pi Mu Epsilon; SACNAS; Mathematical Association of America; American Mathematical Society; GVSU Math & Stats Club."
+    - title: Associate of Arts
+      institution: Grand Rapids Community College, Grand Rapids, MI
+      year: Graduated May 2017
+      description:
+        - President of Student Alliance.
 
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Qernel Technologies — Quantum Computing Researcher (R&D)
+      institution: Qernel Technologies
+      year: December 2026 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Develop research proposals and experimental designs aligned with project objectives.
+        - Collect, organize, and analyze data; maintain accurate documentation of findings.
+        - Prepare reports/presentations and coordinate research activities with collaborators.
+    - title: UNM - Research Assistant
+      institution: Center for Integrated Nanotechnologies (CINT) User
+      year: May 2023 - Present
       description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
+        - Investigate composite operators that provide information about tight-binding models. Such information can include joint eigenvalues and eigenvectors, as well as information on perturbations to a system.
+    - title: Regents Winrock Minority Doctoral Fellowship
+      institution: Regents Winrock Minority Fellow
+      year: August 2020 - April 2022
       description:
+        - Investigate algorithms for computing Floquet Hamiltonians of systems with time-reversal and chiral symmetries.
+    - title: Alayont Fellowship, OURS at GVSU
+      institution: Alayont Fellow
+      year: August 2019 - April 2020
+      description:
+        - Investigated guessing games with two unknowns and one lie. Funding was provided by the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: McNair Scholars Program, OURS at GVSU
+      institution: McNair Scholar and Researcher
+      year: May 2019 - July 2019
+      description:
+        - Investigated domination on planar graphs with automated conjecture-making as a tool. Funding was provided by McNair and the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: Center for Undergraduate Research in Mathematics, CURM at OC
+      institution: Research Collaborator
+      year: August 2018 - April 2019
+      description:
+        - 'Investigated Stirling numbers of the second kind for star graphs denoted as \(F^d_{p,\ell}\). Funding was provided by the Center for Undergraduate Research in Mathematics at Occidental College in California.'
+    - title: MiCUP Scholars Program, at MTU
+      institution: Research Collaborator
+      year: May 2017 - June 2017
+      description:
+        - Investigated and updated the poling oven for the optoelectric devices that were being developed by the graduate students. Funding was provided by the MiCUP Scholars Program at Michigan Technological University.
 
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Publications and Preprints
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Clifford and quadratic composite operators with applications to non-Hermitian physics
+      institution: Physics Letters A, Vol. 581, Article 131536
+      year: "2026"
+      description:
+        - José J. Garcia.
+        - '<a href="https://doi.org/10.1016/j.physleta.2026.131536">doi:10.1016/j.physleta.2026.131536</a>'
+    - title: Curvature-Guided Sparsification for Graphs with Community Structure
+      institution: "arXiv:2610.38708 [cs.SI]"
+      year: "2026"
+      description:
+        - Avin Kolahdooz, Jose Jairo Garcia, Sarah Percival.
+        - '<a href="https://arxiv.org/abs/2610.38708">arXiv:2610.38708</a>'
+    - title: 'Quadratic \(\epsilon\)-pseudospectrum for Biorthogonal Quantum Mechanics'
+      institution: Draft in progress
+      year: Due Dec. 2026
+      description:
+        - José J. Garcia.
 
-- title: Honors and Awards
+- title: Oral and Poster Presentations
   type: time_table
   contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
+    - title: Quadratic Composite Operator and its Applications to Non-Hermitian Physics
+      year: November 8, 2026
+      institution: AMS Fall 2026 Sectional Meeting
+      department: Oral Presentation
+      description:
+        - SS3C — Special Session on Advances in Operator Algebras, III.
+    - title: Quadratic Composite Operator and its Application to Non-Hermitian Physics
+      year: October 31, 2026
+      institution: GS SWAM 2026
+      department: Oral Presentation
+      description:
+        - Scheduled conference talk.
+    - title: A Composite Operator and its Applications to Biorthogonal Quantum Mechanics
+      year: October 23, 2026
+      institution: University of New Mexico
+      department: Oral Presentation
+      description:
+        - Analysis Seminar (Zoom).
+    - title: Composite Operators, Joint Approximate Eigenstates, and Applications to Physics
+      year: October 4, 2024
+      institution: University of New Mexico
+      department: Oral Presentation
+      description:
+        - Mathematical Analysis Seminar.
+    - title: A Composite Operator Approach to Non-Hermitian Physics
+      year: September 11, 2024
+      institution: Sandia National Laboratories
+      department: Poster/Virtual/Oral Presentation
+      description:
+        - Recent results on composite operator approach to non-Hermitian physics.
+    - title: Composite Operator Approach to Non-Hermitian Physics
+      year: August 7, 2024
+      institution: ORISE/DOE
+      department: Oral Presentation
+      description:
+        - Recent results on composite operator approach to non-Hermitian physics.
+    - title: On the Spectral Variation of Almost Normal Matrices and Its Applications
+      year: September 22, 2023
+      institution: The University of New Mexico
+      department: Oral Presentation
+      description:
+        - Investigated the spectral variation of almost normal matrices and its applications.
+    - title: An Operator-Based Approach to Localized States in Non-Hermitian Systems
+      year: September 14, 2023
+      institution: Sandia National Laboratories
+      department: Poster/Virtual/Oral Presentation
+      description:
+        - Pseudospectra, approximately localized states, and non-Hermitian physics.
+    - title: Computing Floquet Hamiltonians with Time-Reversal Symmetry
+      year: July 27, 2022
+      institution: Center for Integrated Nanotechnologies at Sandia National Laboratories
+      department: Oral Presentation
+      description:
+        - Investigated algorithms for computing Floquet Hamiltonians of systems with time-reversal and chiral symmetries.
+    - title: Guessing Games — A Bound for the Responder
+      year: December 5, 2019
+      institution: Mathematics Department at Grand Valley State University
+      department: Oral Presentation
+      description:
+        - Investigated guessing games with two unknown numbers in which the responder can lie at most once; derived a bound required for the responder to win.
+    - title: "Automated Conjecture-Making: Domination on Planar Graphs"
+      year: December 5, 2019
+      institution: Mathematics Department at Grand Valley State University
+      department: Oral Presentation
+      description:
+        - Presented results on domination in planar graphs using automated conjecture-making. Funding was provided by McNair and the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: "Automated Conjecture-Making: Domination on Planar Graphs"
+      year: November 2, 2019
+      institution: Undergraduate Mathematics Day at the University of Dayton
+      department: Oral Presentation
+      description:
+        - Presented results on domination in planar graphs using automated conjecture-making. Funding was provided by McNair and the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: "Automated Conjecture-Making: Domination on Planar Graphs"
+      year: September 5, 2019
+      institution: Summer Scholars Showcase 2019 at Grand Valley State University
+      department: Poster Presentation
+      description:
+        - Presented final results on domination in planar graphs using automated conjecture-making to the McNair Scholars Program and other undergraduate research programs funded by the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: "Automated Conjecture-Making: Domination on Planar Graphs"
+      year: August 1, 2019
+      institution: Mathematical Association of America at MathFest 2019
+      department: Oral Presentation
+      description:
+        - Presented results on domination in planar graphs using automated conjecture-making. Funding was provided by McNair and the Office of Undergraduate Research and Scholarships at Grand Valley State University.
+    - title: Analysis of Children's Healing Center Population
+      year: August 1, 2019
+      institution: Pi Mu Epsilon at MathFest 2019
+      department: Oral Presentation
+      description:
+        - Presented final results from the PIC Math project on behalf of the group.
+    - title: Approaches to Stirling Numbers of Sunflower Graphs
+      year: April 18, 2019
+      institution: Grand Valley State University Mathematics Department
+      department: Oral Presentation
+      description:
+        - Presented final results to the GVSU Mathematics Department, highlighting techniques developed to compute graphical Stirling numbers.
+    - title: Membership and Children's Healing Center
+      year: April 18, 2019
+      institution: Grand Valley State University Mathematics Department
+      department: Oral Presentation
+      description:
+        - Presented final results from a semester project-based math course using data from the Children's Healing Center (Grand Rapids, MI) to identify membership demographics and growth strategies.
+    - title: Stirling Numbers for Sunflower Graphs
+      year: April 13, 2019
+      institution: Midwest Undergraduate Mathematics Symposium
+      department: Oral Presentation
+      description:
+        - Presented results on graphical Stirling numbers, using proper graph colorings and recursion relations to compute the Stirling numbers of a sunflower graph.
+    - title: Stirling Numbers for Sunflower Graphs
+      year: January 18, 2019
+      institution: Mathematical Association of America at the Joint Mathematics Meetings
+      department: Poster Presentation
+      description:
+        - Presented graphical Stirling numbers, their relationship to classical Stirling numbers, and an application of deletion–contraction.
+    - title: Graph Stirling Numbers
+      year: December 6, 2018
+      institution: Grand Valley State University Mathematics Department
+      department: Oral Presentation
+      description:
+        - Presented preliminary results on graphical Stirling numbers to the mathematics department.
+    - title: On the Origin of Numbers
+      year: April 20, 2017
+      institution: Grand Rapids Community College Mathematics Department
+      department: Oral Presentation
+      description:
+        - Discussed the historical development of numerical nomenclature and its uses.
 
-- title: Academic Interests
-  type: nested_list
+- title: Honors, Awards, and Funding
+  type: time_table
   contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
+    - title: UNM Mathematics and Statistics — Outstanding Graduate Student in Research (Pure Mathematics)
+      year: May 2026
+    - title: UNM Mathematics and Statistics — Outstanding Graduate Student in Teaching
+      year: April 2023
+    - title: Mathematics Department Senior Award at Grand Valley State University
+      year: April 2020
+    - title: GVSU Undergraduate Research Scholar at Grand Valley State University
+      year: April 2020
+    - title: Outstanding Poster Award at the Joint Mathematics Meetings
+      year: January 2019
+    - title: Dean's List at Grand Valley State University
+      year: 2018–2019
+      description:
+        - Winter 2018; Winter 2019; Fall 2019.
+    - title: President's List at Grand Rapids Community College
+      year: "2015"
+      description:
+        - Winter 2015; Fall 2015.
+    - title: Dean's List at Grand Rapids Community College
+      year: 2011–2017
+      description:
+        - Fall 2011; Winter 2014; Summer 2014; Summer 2016; Winter 2017.
+    - title: Graduate Student Success Scholarship
+      year: Fall 2026
+      institution: The University of New Mexico
+      department: $4,800
+    - title: CTL Graduate Teaching Scholars Program
+      year: Aug 2023 - May 2024
+      institution: UNM Center for Teaching and Learning / UNM Office of Graduate Studies
+      department: $1,000
+    - title: Regents Winrock Minority Fellowship
+      year: Aug 2020 - Apr 2022
+      institution: UNM Graduate Studies, University of New Mexico
+      department: $40,000
+    - title: APEX Fellowship
+      year: Aug 2020 - Apr 2021
+      institution: UNM El Centro de la Raza, University of New Mexico
+      department: $1,000
+    - title: Alayont Fellowship
+      year: Aug 2019 - Apr 2020
+      institution: Office of Undergraduate Research and Scholarships, Grand Valley State University
+      department: $4,000
+    - title: McNair Stipend
+      year: May 2019 - Jul 2019
+      institution: McNair Scholars Program, Grand Valley State University
+      department: $4,000
+    - title: Research Stipend
+      year: Aug 2018 - Apr 2019
+      institution: Center for Undergraduate Research in Mathematics, Occidental College
+      department: $3,000
+    - title: MiCUP Stipend
+      year: May 2017 - Jun 2017
+      institution: MiCUP Scholars Program, Michigan Technological University
+      department: $2,000
 
-- title: Other Interests
+- title: Professional Development
+  type: time_table
+  contents:
+    - title: 2024 Groundwork for Operator Algebras Lecture Series
+      year: July 15–July 27
+      institution: University of California, Los Angeles
+      description:
+        - The workshop provided graduate students with an accelerated introduction to the basics of operator algebras that is not often found in the typical mathematics graduate coursework.
+    - title: 2023 Modern Mathematics Workshop
+      year: October 25–26
+      institution: Oregon Convention Center
+      description:
+        - The intention of the workshop was to strengthen the interactions between the harmonic analysis, partial differential equations, and probability communities.
+    - title: "2023 Potential Theory Workshop: Intersections in Harmonic Analysis, Partial Differential Equations and Probability"
+      year: October 2–6
+      institution: Centro de Investigación en Matemáticas (CIMAT)
+      description:
+        - The intention of the workshop was to strengthen the interactions between the harmonic analysis, partial differential equations, and probability communities.
+    - title: Responsible Conduct of Research
+      year: Fall 2022
+      institution: The University of New Mexico
+      description:
+        - The training consisted of research ethics across the mathematics curriculum.
+    - title: Career Paths in the Mathematical Sciences
+      year: June 6–7, 2019
+      institution: IMA/Math Alliance Workshop at the University of Minnesota
+      description:
+        - The workshop consisted of plenary lectures, panel discussions, active-learning modules, and networking opportunities.
+    - title: Embracing and Maximizing Feedback
+      year: June 17, 2019
+      institution: McNair Scholars Program at Grand Valley State University
+      description:
+        - The workshop focused on learning how to identify and take feedback with Dr. Lauren Keough.
+    - title: How to Build Mentor Networks
+      year: June 17, 2019
+      institution: McNair Scholars Program at Grand Valley State University
+      description:
+        - The workshop focused on learning how to identify and seek out academic and non-academic mentors, as well as becoming a mentor, with Dr. Jae Basiliere.
+    - title: Work–Life Balance in Graduate School
+      year: June 24, 2019
+      institution: McNair Scholars Program at Grand Valley State University
+      description:
+        - Professional development workshop focused on balancing work and life with Dr. Jae Basiliere.
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Math 1512 - Calculus I
+      year: Aug 2026 - Dec 2026
+      institution: The University of New Mexico
+      description:
+        - Instructor of Record.
+    - title: Math 314 - Linear Algebra with Applications
+      year: Summer 2026
+      institution: The University of New Mexico
+      description:
+        - Instructor of Record.
+    - title: Math 316 - Applied Ordinary Differential Equations
+      year: Summer 2025
+      institution: The University of New Mexico
+      description:
+        - Instructor of Record.
+    - title: Math 375 - Introduction to Numerical Computing
+      year: Spring 2024
+      institution: The University of New Mexico
+      description:
+        - Teaching Assistant (grading two sections).
+    - title: Math 1512 - Calculus I
+      year: Aug 2023 - Dec 2023
+      institution: The University of New Mexico
+      description:
+        - Instructor of Record.
+    - title: TA-Seminar
+      year: Fall 2023
+      institution: The University of New Mexico
+      description:
+        - Co-led recitation for teaching assistants beginning in the calculus sections offered at the University of New Mexico.
+    - title: Math 1522 - Calculus II
+      year: Spring 2023
+      institution: The University of New Mexico
+      description:
+        - Instructor of Record.
+    - title: Teaching Assistant - Mathematics
+      year: Fall 2022
+      institution: The University of New Mexico
+      description:
+        - Ran recitations for Calculus II and later served as Instructor of Record for the course in Spring 2023.
+    - title: Grader - Mathematics
+      year: August 2020 - December 2022
+      institution: The University of New Mexico
+      description:
+        - Course grading for the Mathematics Department at UNM.
+    - title: Math 314 - Linear Algebra with Applications (Grader)
+      year: Fall 2020
+      institution: The University of New Mexico
+      description:
+        - Grader (two sections).
+
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: MEISPP Internship
+      year: May 2024 - August 2024
+      institution: Oak Ridge Institute for Science and Education
+      description:
+        - Minority Educational Institution Student Partnership Program (MEISPP) Research Assistant.
+    - title: GEARUp Tutor - Mathematics
+      year: December 2019 - April 2020
+      institution: Grand Rapids Community College
+      description:
+        - Provided in-class tutoring to underrepresented middle school students in various schools as part of the GEARUp program.
+    - title: Tutor - Cruisin' to College
+      year: June 2018 - August 2018
+      institution: Grand Rapids Community College
+      description:
+        - Tutored high school students in entry-level college math courses.
+    - title: Orientation Ambassador
+      year: May 2018 - August 2018
+      institution: Grand Rapids Community College
+      description:
+        - Assisted students signing up for classes and provided information on college resources.
+    - title: Tutor - TRiO Upward Bound
+      year: June 2018 - July 2018
+      institution: Grand Valley State University
+      description:
+        - Planned activities for students in the summer program and tutored students in mathematics, physics, and Spanish.
+    - title: Professional Tutor - Mathematics
+      year: September 2015 - August 2018
+      institution: Grand Rapids Community College
+      description:
+        - Provided one-on-one and group tutoring. Gave weekly updates to a supervisor and attended training sessions and workshops.
+    - title: Various Companies
+      year: 2005–2016
+      institution: Grand Rapids Community College
+      description:
+        - Tutored high school students in entry-level college math courses.
+
+- title: Service
+  type: time_table
+  contents:
+    - title: UNM Association for Women in Mathematics (AWM) Student Chapter
+      year: Present
+      institution: Treasurer
+      description:
+        - Manages chapter finances and supports event logistics.
+    - title: UNM SIAM Student Chapter
+      year: Present
+      institution: Officer
+      description:
+        - Supports chapter programming and student engagement.
+    - title: UNM Mathematics and Statistics Graduate Student Organization
+      year: Present
+      institution: Officer
+      description:
+        - Assists with graduate-student community building and departmental service.
+    - title: UNM McNair Program
+      year: October 2022 - Present
+      institution: Volunteer Panelist
+      description:
+        - Once a year.
+    - title: URInspiration/URInspiración, ASU, UNM, FIU
+      year: April 5, 2023
+      institution: Moderator and Evaluator — Spanish/Español
+    - title: 2023 UNM Teaching Conference
+      year: March 22, 2023
+      institution: Humanizing Math Education — Panelist
+    - title: Grand Rapids Community College
+      year: September 2016 - September 2020
+      institution: Volunteer Mathematics Tutor
+      description:
+        - Volunteered as a mathematics tutor for students who needed one-on-one help with classes outside of the predetermined tutoring sessions.
+    - title: Math In Action Conference, GVSU
+      year: February 23, 2019
+      institution: Volunteer
+      description:
+        - Math in Action presents lively and informative discussions of current issues in mathematics education while providing an opportunity for practicing PreK–12 teachers, prospective teachers, curriculum directors, and college and university faculty to share ideas, concerns, and resources.
+
+- title: Notable Skills
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - '<strong>Software:</strong> Inventory systems, Microsoft Office Suite, LaTeX'
+    - '<strong>Programming:</strong> Visual Basic, Python, Mathematica, Fortran, zsh/bash, MATLAB'
+    - '<strong>Mathematics:</strong> Tutoring, research methodology, mentoring'
+    - '<strong>Other:</strong> Leadership, mentoring, delegation, bilingual (Spanish)'
