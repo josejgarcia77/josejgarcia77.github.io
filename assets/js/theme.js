@@ -18,6 +18,11 @@ let setThemeSetting = (themeSetting) => {
 
   document.documentElement.setAttribute("data-theme-setting", themeSetting);
 
+  const modeToggle = document.getElementById("light-toggle");
+  if (modeToggle) {
+    modeToggle.setAttribute("aria-label", `Change theme (current setting: ${themeSetting})`);
+  }
+
   applyTheme();
 };
 
@@ -240,6 +245,7 @@ let initTheme = () => {
   document.addEventListener("DOMContentLoaded", function () {
     const mode_toggle = document.getElementById("light-toggle");
 
+    mode_toggle.setAttribute("aria-label", `Change theme (current setting: ${determineThemeSetting()})`);
     mode_toggle.addEventListener("click", function () {
       toggleThemeSetting();
     });

@@ -5,16 +5,29 @@
     var wechatModal = document.getElementById('WeChatMod');
     var wechatBtn = document.querySelectorAll('[id="WeChatBtn"]');
 
+    function setWechatOpen(open) {
+      wechatModal.style.display = open ? 'block' : 'none';
+      for (var i = 0; i < wechatBtn.length; i++) {
+        wechatBtn[i].setAttribute('aria-expanded', String(open));
+      }
+    }
+
     for (var i = 0; i < wechatBtn.length; i++) {
       wechatBtn[i].onclick = function () {
-        wechatModal.style.display = 'block';
+        setWechatOpen(true);
       };
     }
 
     window.onclick = function (event) {
       if (event.target == wechatModal) {
-        wechatModal.style.display = 'none';
+        setWechatOpen(false);
       }
     };
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && wechatModal && wechatModal.style.display === 'block') {
+        setWechatOpen(false);
+      }
+    });
   </script>
 {% endif %}
