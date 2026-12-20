@@ -10,16 +10,8 @@
     } else {
       ninjaKeys.classList.remove('dark');
     }
-
-    const openSearchModal = () => {
-      // collapse navbarNav if expanded on mobile
-      const $navbarNav = $('#navbarNav');
-      if ($navbarNav.hasClass('show')) {
-        $navbarNav.collapse('hide');
-      }
-      ninjaKeys.open();
-    };
   </script>
+  <script defer src="{{ '/assets/js/search-focus.js' | relative_url | bust_file_cache }}"></script>
   <script>
     // get the ninja-keys element
     const ninja = document.querySelector('ninja-keys');
