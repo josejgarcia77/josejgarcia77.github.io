@@ -461,7 +461,8 @@ ul.task-list input[type="checkbox"] {
 }
 
 // Footer
-footer.fixed-bottom {
+footer.fixed-bottom,
+footer.sticky-bottom {
   background-color: var(--global-footer-bg-color);
   font-size: 0.75rem;
 
@@ -483,14 +484,7 @@ footer.fixed-bottom {
 }
 
 footer.sticky-bottom {
-  border-top: 1px solid var(--global-divider-color);
-  padding-top: 40px;
-  padding-bottom: 40px;
-  font-size: 0.9rem;
-
-  .container {
-    text-align: center;
-  }
+  position: static;
 }
 
 // CV
@@ -666,6 +660,10 @@ footer.sticky-bottom {
 
   .col {
     padding-bottom: 1rem;
+
+    > a {
+      scroll-margin-bottom: 8px;
+    }
   }
 
   .grid-sizer,
