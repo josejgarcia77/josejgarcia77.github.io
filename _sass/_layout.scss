@@ -31,6 +31,27 @@ body.sticky-bottom-footer {
   padding-bottom: 0;
 }
 
+.skip-to-content {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1100;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid currentColor;
+  background-color: var(--global-bg-color);
+  color: var(--global-text-color);
+  text-decoration: underline;
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: translateY(0);
+  }
+}
+
+#main-content {
+  scroll-margin-top: 66px;
+}
+
 .container {
   max-width: $max-content-width;
 }
