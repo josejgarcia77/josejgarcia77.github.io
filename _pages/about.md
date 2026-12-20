@@ -7,6 +7,7 @@ subtitle: PhD Candidate in Mathematics | Operator Theory and Computational Metho
 profile:
   align: right
   image: profile_pic.jpg
+  image_alt: Portrait of José Jairo García
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>SMLC 317</p>

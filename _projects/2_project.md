@@ -3,6 +3,7 @@ layout: page
 title: Clifford and Quadratic Composite Operators with Applications to non-Hermitian Physics.
 description: Research project on non-Hermitian physics and composite operators, their gap functions and joint approximate eigenvectors
 img: assets/img/composite_op_project.png
+img_alt: "Heat map over x and y position, with a bright rectangular ring near the center."
 importance: 1
 category: graduate
 related_publications: false

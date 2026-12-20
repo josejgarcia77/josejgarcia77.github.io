@@ -3,6 +3,7 @@ layout: page
 title: Structure Preserving Curvature-Guided Graph Sparsification
 description: A study of curvature-guided methods for sparcifying graphs while maintaining community structure with an eye towards computational improvements.
 img: assets/img/curvature.png
+img_alt: "A curved surface above a graph with two clusters joined by a short path, colored by curvature."
 importance: 1
 category: graduate
 related_publications: false

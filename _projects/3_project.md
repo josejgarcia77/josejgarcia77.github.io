@@ -3,6 +3,7 @@ layout: page
 title: Japanese Tablet Temple Problems
 description: A non-Euclidean geometry math problem motivated by it's Euclidean Counterpart
 img: assets/img/sangaku_project.png
+img_alt: "Three geometric diagrams showing circles and connected points labeled A, B, M, and O1."
 importance: 1
 category: undergraduate
 ---

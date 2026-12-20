@@ -3,6 +3,7 @@ layout: page
 title: Automated Conjecture Making - Domination on Planar Graphs
 description: Determining an upper bound for the radius of a plannar graph via automated conjecture making software.
 img: assets/img/ACM_First_Run_XCrop.png
+img_alt: "Code and output listing computer-generated conjectures about graph domination numbers."
 importance: 1
 category: undergraduate
 related_publications: false

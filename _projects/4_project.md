@@ -3,6 +3,7 @@ layout: page
 title: Searching Games - Two unknowns and a Lie
 description: Results on both online and offline guessing games.
 img: assets/img/searching_games_project.png
+img_alt: "Four guessing-game questions asking how many numbers belong to each set: 0, 1, 2, 3; 0, 7, 8, 9; 0, 3, 4, 5; and 0, 5, 6, 7."
 importance: 1
 category: undergraduate
 related_publications: false
