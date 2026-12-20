@@ -632,6 +632,10 @@ footer.sticky-bottom {
     img {
       width: 100%;
     }
+
+    .card-body .card-text {
+      color: var(--global-text-color);
+    }
   }
 
   .col {
@@ -645,7 +649,7 @@ footer.sticky-bottom {
   }
 
   h2.category {
-    color: var(--global-divider-color);
+    color: var(--global-text-color);
     border-bottom: 1px solid var(--global-divider-color);
     padding-top: 0.5rem;
     margin-top: 2rem;
@@ -676,7 +680,7 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    color: var(--global-text-color);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -737,8 +741,8 @@ footer.sticky-bottom {
         }
 
         > span.more-authors {
-          color: var(--global-text-color-light);
-          border-bottom: 1px dashed var(--global-text-color-light);
+          color: var(--global-text-color);
+          border-bottom: 1px dashed var(--global-text-color);
           cursor: pointer;
 
           &:hover {
